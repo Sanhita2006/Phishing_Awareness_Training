@@ -1,0 +1,25 @@
+{
+  "name": "phishing-awareness-training",
+  "version": "1.0.0",
+  "description": "\\# CodeAlpha Cyber Security Internship – Task 2",
+  "main": "script.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Sanhita2006/CodeAlpha_Phishing_Awareness_Training.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/Sanhita2006/CodeAlpha_Phishing_Awareness_Training/issues"
+  },
+  "homepage": "https://github.com/Sanhita2006/CodeAlpha_Phishing_Awareness_Training#readme",
+  "devDependencies": {
+    "eslint": "^10.17.0",
+    "eslint-plugin-security": "^4.2.1"
+  }
+}

@@ -1,5 +1,4 @@
 
-
 const questions = [
   {
     question: "What is phishing?",
@@ -125,6 +124,7 @@ const answersElement = document.getElementById("answers");
 const feedbackElement = document.getElementById("feedback");
 const nextButton = document.getElementById("next-button");
 const resultElement = document.getElementById("quiz-result");
+const quizElement = document.getElementById("quiz");
 
 function showQuestion() {
   answered = false;
@@ -141,7 +141,7 @@ function showQuestion() {
 
   questionElement.textContent = current.question;
 
-  answersElement.innerHTML = "";
+  answersElement.replaceChildren();
   feedbackElement.textContent = "";
   feedbackElement.className = "";
 
@@ -205,8 +205,7 @@ function selectAnswer(selectedIndex) {
 }
 
 function showResults() {
-  document.getElementById("quiz").style.display = "none";
-
+  quizElement.style.display = "none";
   resultElement.style.display = "block";
 
   const percentage = Math.round(
@@ -223,18 +222,36 @@ function showResults() {
     message = "Keep learning! Review the training materials and try again.";
   }
 
-  resultElement.innerHTML = `
-    <h3>Quiz Completed!</h3>
-    <h2>${score} / ${questions.length}</h2>
-    <p>Your Score: ${percentage}%</p>
-    <p>${message}</p>
-    <button id="restart-button" type="button">Restart Quiz</button>
-  `;
+  resultElement.replaceChildren();
+
+  const heading = document.createElement("h3");
+  heading.textContent = "Quiz Completed!";
+
+  const scoreHeading = document.createElement("h2");
+  scoreHeading.textContent = `${score} / ${questions.length}`;
+
+  const scoreText = document.createElement("p");
+  scoreText.textContent = `Your Score: ${percentage}%`;
+
+  const messageText = document.createElement("p");
+  messageText.textContent = message;
+
+  const restartButton = document.createElement("button");
+  restartButton.id = "restart-button";
+  restartButton.type = "button";
+  restartButton.textContent = "Restart Quiz";
+
+  resultElement.append(
+    heading,
+    scoreHeading,
+    scoreText,
+    messageText,
+    restartButton
+  );
 
   progressFill.style.width = "100%";
 
-  document.getElementById("restart-button")
-    .addEventListener("click", restartQuiz);
+  restartButton.addEventListener("click", restartQuiz);
 }
 
 function nextQuestion() {
@@ -254,7 +271,7 @@ function restartQuiz() {
   answered = false;
 
   resultElement.style.display = "none";
-  document.getElementById("quiz").style.display = "block";
+  quizElement.style.display = "block";
 
   showQuestion();
 }

@@ -13,12 +13,12 @@
 </p>
 
 <p align="center">
-  A responsive, interactive cybersecurity awareness website designed to help users understand phishing attacks, recognize suspicious messages, identify social engineering techniques, and develop safer online habits.
+  A responsive and interactive cybersecurity awareness platform designed to help users understand phishing attacks, recognize suspicious messages, identify social engineering techniques, and develop safer online habits.
 </p>
 
 ---
 
-## 🌐 Project Overview
+## 🌐 About The Project
 
 **PhishGuard** is a web-based Phishing Awareness Training platform developed as part of the **CodeAlpha Cyber Security Internship — Task 2**.
 
@@ -40,7 +40,7 @@ Instead of presenting only theoretical information, the website guides users thr
 
 ---
 
-# ✨ Key Features
+# 🚀 Key Features
 
 | Feature | Description |
 |---|---|
@@ -66,89 +66,165 @@ PhishGuard follows a lightweight front-end architecture using three core technol
 - **CSS3** controls the visual appearance, layout, and responsive design.
 - **JavaScript** manages the interactive quiz, answer validation, score calculation, feedback, and navigation between questions.
 
-## 1. High-Level Architecture
+## 1. 🌈 High-Level System Architecture
 
 ```mermaid
 flowchart TD
-    A["User / Web Browser"] --> B["PhishGuard Website"]
+    A(["🌐 User / Web Browser"]):::user
+    B["🛡️ PhishGuard Website"]:::core
 
-    B --> C["index.html"]
-    B --> D["style.css"]
-    B --> E["script.js"]
+    A --> B
 
-    C --> F["Website Structure & Learning Content"]
-    D --> G["Visual Design & Responsive Layout"]
-    E --> H["Interactive Quiz Engine"]
+    B --> C["📄 index.html"]:::html
+    B --> D["🎨 style.css"]:::css
+    B --> E["⚡ script.js"]:::js
 
-    F --> I["Phishing Awareness Modules"]
-    F --> J["Social Engineering Content"]
-    F --> K["Security Best Practices"]
-    F --> L["Real-World Examples"]
+    C --> F["📚 Website Structure & Learning Content"]:::content
+    D --> G["✨ Visual Design & Responsive Layout"]:::design
+    E --> H["🧠 Interactive Quiz Engine"]:::engine
 
-    H --> M["Question Rendering"]
-    H --> N["Answer Validation"]
-    H --> O["Score Calculation"]
-    H --> P["Instant Feedback"]
-    H --> Q["Quiz Results & Restart"]
+    F --> I["🎯 Phishing Awareness"]:::learning
+    F --> J["🎭 Social Engineering"]:::learning
+    F --> K["🔐 Security Best Practices"]:::learning
+    F --> L["🌍 Real-World Examples"]:::learning
 
-    I --> R["Learning Experience"]
-    J --> R
-    K --> R
-    L --> R
-    M --> R
-    N --> R
-    O --> R
-    P --> R
-    Q --> R
+    H --> M["❓ Question Rendering"]:::quiz
+    H --> N["✅ Answer Validation"]:::success
+    H --> O["📊 Score Calculation"]:::success
+    H --> P["💬 Instant Feedback"]:::quiz
+    H --> Q["🏆 Final Results"]:::success
+
+    classDef user fill:#1D4ED8,stroke:#93C5FD,color:#FFFFFF,stroke-width:3px
+    classDef core fill:#6D28D9,stroke:#C4B5FD,color:#FFFFFF,stroke-width:3px
+    classDef html fill:#EA580C,stroke:#FDBA74,color:#FFFFFF,stroke-width:2px
+    classDef css fill:#2563EB,stroke:#93C5FD,color:#FFFFFF,stroke-width:2px
+    classDef js fill:#CA8A04,stroke:#FDE047,color:#FFFFFF,stroke-width:2px
+    classDef content fill:#0E7490,stroke:#67E8F9,color:#FFFFFF
+    classDef design fill:#1D4ED8,stroke:#93C5FD,color:#FFFFFF
+    classDef engine fill:#7E22CE,stroke:#D8B4FE,color:#FFFFFF
+    classDef learning fill:#047857,stroke:#6EE7B7,color:#FFFFFF
+    classDef quiz fill:#B45309,stroke:#FCD34D,color:#FFFFFF
+    classDef success fill:#15803D,stroke:#86EFAC,color:#FFFFFF
 ```
 
-## 2. Application Architecture
+## 2. 🎨 Application Architecture
 
 ```mermaid
 flowchart TB
-    A["PhishGuard Application"]
+    A(["🛡️ PHISHGUARD APPLICATION"]):::main
 
-    A --> B["Presentation Layer"]
-    A --> C["Styling Layer"]
-    A --> D["Interaction Layer"]
+    A --> B["🎨 Presentation Layer"]:::blue
+    A --> C["✨ Styling Layer"]:::purple
+    A --> D["⚡ Interaction Layer"]:::orange
 
-    B --> E["index.html"]
-    C --> F["style.css"]
-    D --> G["script.js"]
+    B --> E["📄 index.html"]:::blue
+    C --> F["🎨 style.css"]:::purple
+    D --> G["💻 script.js"]:::orange
 
-    E --> H["Navigation"]
-    E --> I["Hero Section"]
-    E --> J["Learning Sections"]
-    E --> K["Quiz Interface"]
+    E --> H["🧭 Navigation"]:::cyan
+    E --> I["🌐 Hero Section"]:::cyan
+    E --> J["📚 Learning Modules"]:::cyan
+    E --> K["🧠 Quiz Interface"]:::cyan
 
-    F --> L["Typography & Colors"]
-    F --> M["Cards & Layout"]
-    F --> N["Responsive Design"]
+    F --> L["Typography & Colors"]:::pink
+    F --> M["Cards & Layout"]:::pink
+    F --> N["Responsive Design"]:::pink
 
-    G --> O["Question Data"]
-    G --> P["Quiz State"]
-    G --> Q["Answer Checking"]
-    G --> R["Score & Results"]
+    G --> O["❓ Question Data"]:::green
+    G --> P["🔄 Quiz State"]:::green
+    G --> Q["✅ Answer Validation"]:::green
+    G --> R["🏆 Score & Results"]:::green
+
+    classDef main fill:#581C87,stroke:#D8B4FE,color:#FFFFFF,stroke-width:4px
+    classDef blue fill:#1D4ED8,stroke:#93C5FD,color:#FFFFFF,stroke-width:2px
+    classDef purple fill:#7C3AED,stroke:#C4B5FD,color:#FFFFFF,stroke-width:2px
+    classDef orange fill:#C2410C,stroke:#FDBA74,color:#FFFFFF,stroke-width:2px
+    classDef cyan fill:#0E7490,stroke:#67E8F9,color:#FFFFFF
+    classDef pink fill:#BE185D,stroke:#F9A8D4,color:#FFFFFF
+    classDef green fill:#047857,stroke:#6EE7B7,color:#FFFFFF
 ```
 
-## 3. User Learning Workflow
-
-The website follows a structured learning journey:
+## 3. 🗺️ User Learning Journey
 
 ```mermaid
 flowchart TD
-    A["Visit PhishGuard"] --> B["Explore Introduction"]
-    B --> C["Understand Phishing"]
-    C --> D["Recognize Warning Signs"]
-    D --> E["Learn Social Engineering"]
-    E --> F["Study Protection Methods"]
-    F --> G["Explore Real-World Examples"]
-    G --> H["Take Interactive Quiz"]
-    H --> I["Receive Instant Feedback"]
-    I --> J["View Final Score"]
-    J --> K{"Want to Try Again?"}
+    A(["🚀 Start Training"]):::start
+    B["🌐 Explore Introduction"]:::blue
+    C["🎣 Understand Phishing"]:::purple
+    D["🔍 Recognize Warning Signs"]:::orange
+    E["🎭 Learn Social Engineering"]:::pink
+    F["🔐 Study Protection Methods"]:::green
+    G["🌍 Explore Real-World Examples"]:::cyan
+    H["🧠 Take Interactive Quiz"]:::quiz
+    I["💬 Receive Instant Feedback"]:::feedback
+    J["🏆 View Final Score"]:::success
+    K{"Try Again?"}:::decision
+    L(["🎓 Training Completed"]):::finish
+
+    A --> B --> C --> D --> E --> F --> G --> H --> I --> J --> K
     K -->|Yes| H
-    K -->|No| L["Complete Training"]
+    K -->|No| L
+
+    classDef start fill:#1D4ED8,stroke:#93C5FD,color:#FFFFFF,stroke-width:3px
+    classDef blue fill:#2563EB,stroke:#BFDBFE,color:#FFFFFF
+    classDef purple fill:#7C3AED,stroke:#DDD6FE,color:#FFFFFF
+    classDef orange fill:#C2410C,stroke:#FDBA74,color:#FFFFFF
+    classDef pink fill:#BE185D,stroke:#F9A8D4,color:#FFFFFF
+    classDef green fill:#047857,stroke:#6EE7B7,color:#FFFFFF
+    classDef cyan fill:#0E7490,stroke:#67E8F9,color:#FFFFFF
+    classDef quiz fill:#B45309,stroke:#FCD34D,color:#FFFFFF
+    classDef feedback fill:#6D28D9,stroke:#C4B5FD,color:#FFFFFF
+    classDef success fill:#15803D,stroke:#86EFAC,color:#FFFFFF
+    classDef decision fill:#92400E,stroke:#FDE68A,color:#FFFFFF,stroke-width:3px
+    classDef finish fill:#065F46,stroke:#6EE7B7,color:#FFFFFF,stroke-width:3px
+```
+
+## 4. 🧠 Interactive Quiz Architecture
+
+```mermaid
+flowchart TD
+    A(["🧠 Start Quiz"]):::start
+    B["📥 Load Question"]:::blue
+    C["📋 Display Four Options"]:::purple
+    D["👆 User Selects Answer"]:::orange
+    E["⚙️ Validate Answer"]:::process
+
+    F{"Correct Answer?"}:::decision
+
+    G["✅ Increase Score"]:::success
+    H["❌ Score Unchanged"]:::error
+
+    I["💬 Display Explanation"]:::feedback
+    J{"More Questions?"}:::decision
+    K["➡️ Load Next Question"]:::blue
+    L["📊 Calculate Percentage"]:::process
+    M(["🏆 Display Final Results"]):::success
+    N{"Restart Quiz?"}:::decision
+
+    A --> B --> C --> D --> E --> F
+    F -->|Yes| G
+    F -->|No| H
+    G --> I
+    H --> I
+    I --> J
+    J -->|Yes| K
+    K --> B
+    J -->|No| L
+    L --> M
+    M --> N
+    N -->|Yes| A
+    N -->|No| O(["🎓 Finish"]):::finish
+
+    classDef start fill:#1D4ED8,stroke:#93C5FD,color:#FFFFFF,stroke-width:3px
+    classDef blue fill:#2563EB,stroke:#BFDBFE,color:#FFFFFF
+    classDef purple fill:#7C3AED,stroke:#DDD6FE,color:#FFFFFF
+    classDef orange fill:#C2410C,stroke:#FDBA74,color:#FFFFFF
+    classDef process fill:#0E7490,stroke:#67E8F9,color:#FFFFFF
+    classDef decision fill:#92400E,stroke:#FDE68A,color:#FFFFFF,stroke-width:2px
+    classDef success fill:#047857,stroke:#6EE7B7,color:#FFFFFF,stroke-width:2px
+    classDef error fill:#B91C1C,stroke:#FCA5A5,color:#FFFFFF
+    classDef feedback fill:#6D28D9,stroke:#C4B5FD,color:#FFFFFF
+    classDef finish fill:#065F46,stroke:#6EE7B7,color:#FFFFFF,stroke-width:3px
 ```
 
 ---
@@ -157,7 +233,7 @@ flowchart TD
 
 PhishGuard is organized into six major learning sections.
 
-## Module 01 — Understanding Phishing
+## 01. 🎣 Understanding Phishing
 
 **Website Section:** `#learn`
 
@@ -175,9 +251,11 @@ This section introduces phishing and explains how attackers use deception to obt
 | Whaling | Targeted attacks against senior executives or high-profile individuals. |
 | Clone Phishing | Fraudulent copies of legitimate messages containing malicious links or attachments. |
 
-**Learning Outcome:** Understand different phishing techniques and the ways attackers use trusted communication channels to deceive people.
+<text color="#10B981" weight="semibold">Learning Outcome:</text>
 
-## Module 02 — Recognizing Phishing
+Understand different phishing techniques and the ways attackers use trusted communication channels to deceive people.
+
+## 02. 🔍 Recognizing Phishing
 
 **Website Section:** `#recognize`
 
@@ -194,21 +272,13 @@ This module teaches users how to identify suspicious communication before intera
 | Unexpected Attachments | Files received from unknown or unverified senders. |
 | Fake Websites | Unusual domain names, spelling errors, and misleading URLs. |
 
-### Important Security Lesson
+**Important Security Lesson:** HTTPS does not automatically mean a website is trustworthy. Always verify the domain and the source of a request.
 
-**HTTPS does not automatically mean a website is trustworthy.**
-
-A secure connection does not prove that the website operator is legitimate. Always verify the domain and the source of a request.
-
-**Learning Outcome:** Develop the ability to identify suspicious communication and avoid interacting with potentially fraudulent links and websites.
-
-## Module 03 — Social Engineering Techniques
+## 03. 🎭 Social Engineering Techniques
 
 **Website Section:** `#social-engineering`
 
 Social engineering attacks exploit human psychology rather than relying only on technical vulnerabilities.
-
-### Techniques Explained
 
 | Technique | Description |
 |---|---|
@@ -217,44 +287,38 @@ Social engineering attacks exploit human psychology rather than relying only on 
 | Tailgating | Gaining unauthorized physical access by following an authorized person. |
 | Urgency and Fear | Creating panic or pressure to influence decisions without verification. |
 
-**Learning Outcome:** Understand how attackers exploit trust, curiosity, fear, and human behavior to manipulate victims.
+**Learning Outcome:** Understand how attackers exploit trust, curiosity, fear, and human behavior.
 
-## Module 04 — Phishing Prevention
+## 04. 🔐 Phishing Prevention
 
 **Website Section:** `#protection`
-
-This module presents practical security habits that help reduce the risk of phishing attacks.
 
 ### Six Essential Protection Practices
 
 | No. | Practice | Why It Matters |
 |---|---|---|
-| 01 | Verify the Sender | Confirm the identity of the sender before trusting unexpected requests. |
+| 01 | Verify the Sender | Confirm the identity of the sender. |
 | 02 | Think Before Clicking | Avoid suspicious links and visit official websites directly. |
 | 03 | Use Strong Passwords | Use unique passwords and a trusted password manager. |
-| 04 | Enable MFA | Add an extra authentication layer to online accounts. |
-| 05 | Keep Software Updated | Install security updates for operating systems and applications. |
-| 06 | Report Suspicious Messages | Report suspected phishing attempts to the relevant organization or security team. |
+| 04 | Enable MFA | Add an extra authentication layer. |
+| 05 | Keep Software Updated | Install security updates. |
+| 06 | Report Suspicious Messages | Report suspected phishing attempts. |
 
-**Learning Outcome:** Build safer online habits and understand how simple security practices can prevent common phishing incidents.
+**Learning Outcome:** Build safer online habits and reduce common phishing risks.
 
-## Module 05 — Real-World Phishing Examples
+## 05. 🌍 Real-World Phishing Examples
 
 **Website Section:** `#examples`
-
-This section connects theoretical knowledge with practical examples.
 
 ### Case Study: Google & Facebook Business Email Compromise
 
 The website describes a business email compromise fraud case involving impersonation of a legitimate supplier and fraudulent invoices.
 
-The incident demonstrates how attackers can exploit trust in business communication and manipulate employees into making unauthorized payments.
-
 **Key Lessons:**
 
 - Verify unexpected payment requests independently.
 - Do not trust an email based only on its display name.
-- Confirm changes to payment information through a separate trusted channel.
+- Confirm payment changes through a separate trusted channel.
 - Follow organizational financial approval procedures.
 
 ### Educational Phishing Simulation
@@ -270,7 +334,7 @@ The website also presents a fictional example of a message threatening account s
 
 This is an educational example, not a real credential collection page.
 
-## Module 06 — Interactive Phishing Awareness Quiz
+## 06. 🧠 Interactive Phishing Awareness Quiz
 
 **Website Section:** `#quiz`
 
@@ -291,50 +355,17 @@ The final module tests the knowledge gained from the previous learning sections.
 | Final Results | Displays total score and percentage |
 | Restart | Resets the quiz for another attempt |
 
-### Quiz Execution Architecture
-
-```mermaid
-flowchart TD
-    A["Start Quiz"] --> B["Load Question"]
-    B --> C["Display Four Options"]
-    C --> D["User Selects Answer"]
-    D --> E["Validate Answer"]
-
-    E --> F{"Correct?"}
-
-    F -->|Yes| G["Increase Score"]
-    F -->|No| H["Keep Score Unchanged"]
-
-    G --> I["Display Explanation"]
-    H --> I
-
-    I --> J{"More Questions?"}
-
-    J -->|Yes| K["Load Next Question"]
-    K --> B
-
-    J -->|No| L["Calculate Percentage"]
-    L --> M["Display Final Results"]
-    M --> N["Restart Quiz"]
-```
-
 ### Score Calculation
-
-The quiz calculates the percentage using:
 
 ```text
 Percentage = (Correct Answers / Total Questions) × 100
 ```
-
-The result message depends on the final percentage:
 
 | Score | Feedback |
 |---|---|
 | 80% or above | Excellent! Strong understanding of phishing awareness. |
 | 50%–79% | Good effort! Review the lessons to improve your knowledge. |
 | Below 50% | Keep learning! Review the training materials and try again. |
-
-**Learning Outcome:** Evaluate phishing awareness through practical questions and immediate explanations.
 
 ---
 
@@ -361,52 +392,21 @@ CodeAlpha_Phishing_Awareness_Training/
 
 ## File Responsibilities
 
-### `index.html` — Presentation Structure
-
-Contains:
-
-- Navigation bar
-- Hero section
-- Phishing awareness content
-- Phishing warning signs
-- Social engineering content
-- Protection practices
-- Real-world examples
-- Interactive quiz interface
-- Footer
-
-### `style.css` — Visual Design
-
-Responsible for:
-
-- Website colors and typography
-- Navigation styling
-- Hero section layout
-- Content cards and grids
-- Buttons and interactive elements
-- Quiz appearance
-- Responsive layout for different screen sizes
-
-### `script.js` — Interactive Functionality
-
-Responsible for:
-
-- Quiz question data
-- Displaying questions and answer options
-- Validating selected answers
-- Disabling answer options after selection
-- Displaying correct and incorrect feedback
-- Updating the score
-- Moving between questions
-- Calculating final results
-- Restarting the quiz
+| File | Responsibility |
+|---|---|
+| `index.html` | Main website structure, navigation, educational content, and quiz interface. |
+| `style.css` | Colors, typography, layout, cards, buttons, and responsive design. |
+| `script.js` | Quiz questions, answer validation, feedback, score calculation, and restart functionality. |
+| `Phishing-Awareness-Training.zip` | Project ZIP archive. |
+| `README.md` | Project documentation and setup guide. |
 
 ---
 
 # 🛠️ Technology Stack
 
-<details>
-<summary><b>View Technology Details</b></summary>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=html,css,js,vscode,git,github" />
+</p>
 
 | Technology | Role |
 |---|---|
@@ -414,14 +414,10 @@ Responsible for:
 | CSS3 | Styling, layout, and responsive interface |
 | Vanilla JavaScript | Quiz logic and user interactions |
 | DOM Manipulation | Dynamically updating quiz elements |
-| Event Listeners | Handling user answer selections and navigation |
+| Event Listeners | Handling user selections and navigation |
 | CSS Media Queries | Adapting the layout to different screen sizes |
 
-</details>
-
 ### Why These Technologies?
-
-The project uses core front-end technologies without requiring a large framework.
 
 - HTML keeps the content structured.
 - CSS creates a consistent visual experience.
@@ -434,25 +430,25 @@ The project uses core front-end technologies without requiring a large framework
 
 PhishGuard is a static website. It does not require Python, Node.js, a database, or a backend server.
 
-## Step 01 — Clone the Repository
+### Step 01 — Clone the Repository
 
 ```bash
 git clone https://github.com/Sanhita2006/CodeAlpha_Phishing_Awareness_Training.git
 ```
 
-## Step 02 — Open the Project Folder
+### Step 02 — Open the Project Folder
 
 ```bash
 cd CodeAlpha_Phishing_Awareness_Training
 ```
 
-## Step 03 — Open in VS Code
+### Step 03 — Open in VS Code
 
 ```bash
 code .
 ```
 
-## Step 04 — Run the Website
+### Step 04 — Run the Website
 
 Simply open:
 
@@ -462,21 +458,13 @@ index.html
 
 in your preferred web browser.
 
-Alternatively, use the VS Code Live Server extension and select:
+Alternatively, use the VS Code Live Server extension and select **Open with Live Server**.
 
-```text
-Open with Live Server
-```
-
-### No Additional Installation Required!
-
-The website uses HTML, CSS, and browser-native JavaScript.
+<badge color="success">No additional installation required</badge>
 
 ---
 
-# 🔄 Internal Application Flow
-
-The project separates content presentation from interactive quiz behavior.
+# 🔄 Internal Application Execution Flow
 
 ```mermaid
 sequenceDiagram
@@ -493,11 +481,14 @@ sequenceDiagram
     HTML->>JS: Load JavaScript
     JS->>Quiz: Initialize Quiz
     Quiz->>HTML: Render First Question
+
     User->>Quiz: Select Answer
     Quiz->>Quiz: Validate Answer
     Quiz->>HTML: Display Feedback and Score
+
     User->>Quiz: Click Next Question
     Quiz->>HTML: Render Next Question
+
     Quiz->>HTML: Display Final Results
     User->>Quiz: Restart Quiz
     Quiz->>HTML: Reset Quiz State
@@ -528,11 +519,9 @@ PhishGuard is designed as a defensive cybersecurity education project.
 
 ---
 
-# 🎓 Learning Outcomes
+# 📚 Concepts & Skills Learned
 
-Developing and exploring this project helps strengthen knowledge in:
-
-| Area | Skills Developed |
+| Area | Learning Outcome |
 |---|---|
 | Cybersecurity | Phishing awareness and online safety |
 | Social Engineering | Understanding human-based attack techniques |
@@ -548,9 +537,7 @@ Developing and exploring this project helps strengthen knowledge in:
 
 # 🚀 Future Improvements
 
-The current project provides a foundation for further development.
-
-Possible future enhancements include:
+The following are possible extensions for future versions. They are not claimed as current features.
 
 - Add interactive phishing email analysis exercises.
 - Add a suspicious URL identification exercise.
@@ -562,26 +549,27 @@ Possible future enhancements include:
 - Add multilingual training content.
 - Add more interactive learning scenarios.
 
-These are proposed improvements, not existing features.
-
 ---
 
 # 🎯 Core Security Message
 
 Phishing prevention begins with awareness.
 
-Before trusting an unexpected message, always:
+```mermaid
+flowchart TD
+    A(["🛑 STOP"]):::red
+    B["🔍 CHECK"]:::orange
+    C["🔐 VERIFY"]:::blue
+    D["🛡️ PROTECT"]:::green
+    E(["🚨 REPORT"]):::purple
 
-```text
-       STOP
-         ↓
-       CHECK
-         ↓
-      VERIFY
-         ↓
-      PROTECT
-         ↓
-       REPORT
+    A --> B --> C --> D --> E
+
+    classDef red fill:#B91C1C,stroke:#FCA5A5,color:#FFFFFF,stroke-width:3px
+    classDef orange fill:#C2410C,stroke:#FDBA74,color:#FFFFFF,stroke-width:2px
+    classDef blue fill:#1D4ED8,stroke:#93C5FD,color:#FFFFFF,stroke-width:2px
+    classDef green fill:#047857,stroke:#6EE7B7,color:#FFFFFF,stroke-width:2px
+    classDef purple fill:#6D28D9,stroke:#C4B5FD,color:#FFFFFF,stroke-width:3px
 ```
 
 - **STOP** before reacting to unexpected messages.
@@ -610,9 +598,8 @@ Before trusting an unexpected message, always:
 
 **Sanhita Bhattacharjee**
 
-GitHub: [@Sanhita2006](https://github.com/Sanhita2006)
-
-Project Repository: [CodeAlpha_Phishing_Awareness_Training](https://github.com/Sanhita2006/CodeAlpha_Phishing_Awareness_Training)
+- GitHub: [@Sanhita2006](https://github.com/Sanhita2006)
+- Repository: [CodeAlpha_Phishing_Awareness_Training](https://github.com/Sanhita2006/CodeAlpha_Phishing_Awareness_Training)
 
 ---
 
